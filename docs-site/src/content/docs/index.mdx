@@ -1,0 +1,36 @@
+---
+title: Plataformero Docs
+description: Game design and architecture documentation for Plataformero.
+template: splash
+hero:
+  tagline: Design documents, UX specs, and architecture decisions for Plataformero — generated from the project's design/ and docs/ directories.
+  image:
+    file: ../../assets/houston.webp
+  actions:
+    - text: Browse Game Design
+      link: /gdd/
+      icon: right-arrow
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## What's here
+
+<CardGrid stagger>
+	<Card title="Game Design" icon="pencil">
+		GDDs from `design/gdd/` — mechanics, systems, and formulas.
+	</Card>
+	<Card title="UX" icon="document">
+		Screen and flow specs from `design/ux/`.
+	</Card>
+	<Card title="Quick Specs" icon="add-document">
+		Lightweight tuning and balance notes from `design/quick-specs/`.
+	</Card>
+	<Card title="Architecture" icon="setting">
+		ADRs and the control manifest from `docs/architecture/`.
+	</Card>
+</CardGrid>
+
+This site is generated automatically from the project's design and architecture
+documents — there is nothing to maintain here directly. See the `docs-publisher`
+agent and the `/publish-docs` skill in the main repo.
