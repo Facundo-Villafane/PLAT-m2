@@ -14,6 +14,15 @@ Desktop.ini
 CLAUDE.local.md
 production/session-logs/
 
+# === CCGS Framework (local tooling, not part of the game project) ===
+.claude/
+CCGS Skill Testing Framework/
+/README.md
+/LICENSE
+/CONTRIBUTING.md
+/SECURITY.md
+/UPGRADING.md
+
 # === Internal Planning (not for public) ===
 
 expansions/
